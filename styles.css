@@ -1,0 +1,122 @@
+
+
+
+
+input
+{
+margin-bottom:3%;
+border-radius:10px;
+width:50%;
+border: 1px solid black;
+}
+
+.BG
+{
+    margin-left:auto;
+    margin-right:auto;
+    width:35%;
+    background:#4F4C52;
+    border:3px solid #fff;
+    border-radius:30px;
+}
+
+fieldset.main
+{
+    width:90%;
+    margin-left:auto;
+    margin-right:auto;
+    border-radius:15px;
+    margin-bottom:2%;
+    padding:1%
+    border:1px solid #fff;
+    color:#fff;
+    
+}
+
+.font1
+{
+    color:#fff;
+    font-size:25px;
+}
+
+
+/*Page 1*/
+
+  
+    *{
+    padding:0;
+    box-sizing:border-box;
+    margin:0;
+    }
+    
+    
+    .p14laplogo{
+    margin:0 auto;
+   display:block;
+   width:100%;
+    }
+    .p1brdr
+     {
+    border:1px solid #000;
+    border-radius:10px;
+    background:black;
+    color:white;
+    padding-top:1%;
+    padding-bottom:1%;
+    border-bottom:1px solid purple;
+    font-size:35px;
+    }
+    
+    .p1bdy{
+
+    background:white;
+    }
+    
+    
+    
+    
+    .p1f1
+    {
+    color:purple;
+    text-align:center;
+    font-size:100px;
+    }
+    
+    .p1f2
+    {
+    margin:20%;
+    color:purple;
+    text-align:center;
+    font-size:70px;
+    }
+    
+    .p1asus
+    {
+    width:18%;
+    float:left;
+    border:1px solid black;
+    background:black;
+    border-radius:20px;
+    color:white;
+    padding-bottom:10%;
+    padding-top:1%;
+    text-align:center;
+    }
+    
+    .p1asuspic
+    {
+    width:100%;
+    }
+    
+     .p2lenovo
+    {
+    width:18%;
+    float:left;
+    border:1px solid black;
+    background:black;
+    border-radius:20px;
+    color:white;
+    padding-bottom:10%;
+    padding-top:1%;
+    text-align:center;
+    }
