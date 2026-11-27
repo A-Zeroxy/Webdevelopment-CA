@@ -42,81 +42,174 @@ fieldset.main
 
 /*Page 1*/
 
-  
-    *{
-    padding:0;
-    box-sizing:border-box;
-    margin:0;
+
+
+
+/*page 2 */
+
+    .p2bdy{
+
+    background:#000;
     }
+     
     
-    
-    .p14laplogo{
-    margin:0 auto;
-   display:block;
-   width:100%;
-    }
-    .p1brdr
+     .p2brdr
      {
-    border:1px solid #000;
+    border:3px solid #180132;
     border-radius:10px;
     background:black;
-    color:white;
     padding-top:1%;
     padding-bottom:1%;
-    border-bottom:1px solid purple;
-    font-size:35px;
-    }
-    
-    .p1bdy{
+    color:white;
+    font-size:30px;
+    width:100%;
 
-    background:white;
+    
+    
     }
     
     
-    
-    
-    .p1f1
-    {
-    color:purple;
+      .navbar ul{
+    background:black;
+    padding:0px;
+    list-style-type:none;
+    margin:0;
     text-align:center;
-    font-size:100px;
+    overflow: hidden;
+    display:flex;
+    justify-content:space-around;
+  
     }
     
-    .p1f2
-    {
-    margin:20%;
-    color:purple;
+    .navbar a{
+ 
+    text-decoration:none;
+    display: block;
+    color:#3F1066;
+    }
+   
+   .navbar a:hover{
+   color:#525252;
+   padding:10px;
+   border-bottom: 1px solid #525252;
+ 
+   }
+   
+    .p2d1d2{
+    border:2px solid white;
+    color:white;
+    font-size:30px;
+    padding:10px;
+    margin:30px 50px;
+    width:15%;
+    
+    }
+    .p2box1{
+    display:flex;
+    justify-content: space-between;
+    width:100%;
+    border:1px solid #525252;
+    border-radius:10px;
+    }
+    
+    .p2liststyle{
+    
+      padding:0px;
+      margin:0px;
+      text-align:left;
+      list-style-position:inside;
+    }
+    
+    .buy{
+    border:3px solid white;
+    margin-top:35px;
     text-align:center;
-    font-size:70px;
+    color:#000;
+    background:#3F1066;
+    border-color:#000;
     }
-    
-    .p1asus
+  
+  
+    .p2razer16
     {
-    width:18%;
+    width:26%;
     float:left;
     border:1px solid black;
-    background:black;
+    background:#030303;
     border-radius:20px;
-    color:white;
-    padding-bottom:10%;
+    color:#fff;
+    min-height:930px;
     padding-top:1%;
+    margin-left:6%;
+    margin-top:50px;
     text-align:center;
     }
     
-    .p1asuspic
+     .p1asuspic
     {
     width:100%;
     }
     
-     .p2lenovo
+    
+     .p2explore{
+    margin-top:20px;
+    padding:50px;
+    font-size:20px;
+    float:left;
+    margin-left:5px;
+    color:#525252;
+    }
+    
+    
+    .p2asus2
     {
-    width:18%;
+    width:26%;
     float:left;
     border:1px solid black;
-    background:black;
+    background:#030303;
     border-radius:20px;
-    color:white;
-    padding-bottom:10%;
+    color:#fff;
+    min-height:930px;
     padding-top:1%;
     text-align:center;
+    margin-left:5%;
+    margin-top:50px;
     }
+    
+     .p2msi2
+    {
+    width:26%;
+    float:right;
+    border:1px solid black;
+    background:#030303;
+    border-radius:20px;
+    color:#fff;
+    min-height:930px;
+    padding-top:1%;
+    text-align:center;
+    margin-right:6%;
+    margin-top:50px;
+    }
+    
+    
+     .fotr{
+    border:3px solid #262626;
+    border-radius:10px;
+    color:black;
+    padding:20px;
+    clear:both;
+    font-size:25px;
+    background:#525252;
+    margin-top:200px;
+    min-height:400px;
+  
+    }
+    
+    .liststyle{
+      list-style-type:none;
+    }
+       
+    
+    
+ 
+    
