@@ -1,14 +1,18 @@
 
 
+   *{
+    padding:0;
+    box-sizing:border-box;
+    margin:0;
+    }
 
-
-input
-{
-margin-bottom:3%;
-border-radius:10px;
-width:50%;
-border: 1px solid black;
-}
+    input
+    {
+    margin-bottom:3%;
+    border-radius:10px;
+    width:50%;
+    border: 1px solid black;
+    }
 
 .BG
 {
@@ -16,8 +20,8 @@ border: 1px solid black;
     margin-right:auto;
     width:35%;
     background:#4F4C52;
-    border:3px solid #fff;
-    border-radius:30px;
+    border:0.1875rem solid #fff;
+    border-radius:1.875rem;
 }
 
 fieldset.main
@@ -25,7 +29,7 @@ fieldset.main
     width:90%;
     margin-left:auto;
     margin-right:auto;
-    border-radius:15px;
+    border-radius:0.9375rem;
     margin-bottom:2%;
     padding:1%
     border:1px solid #fff;
@@ -36,97 +40,347 @@ fieldset.main
 .font1
 {
     color:#fff;
-    font-size:25px;
+    font-size:1.5625rem;
+   
 }
+
+    label, input{
+   padding-left:1.25rem;
+}
+
+   select{
+   border:0.1875rem solid #000;
+   margin-bottom:9.375rem;
+   font-size:0.625rem;
+   font-size:1.875rem;
+   }
+
+    input[type=submit] {
+    display: block;
+    margin:0 auto;
+    } 
+
+    .subset{
+    text-align:center:
+    
+    }
+
+
+
+
+/* sitemap*/
+    .sitemapbg{
+    background:#000;
+    padding:1.25rem;
+    font-size:2.5rem;
+    margin-top:3.125rem;
+    margin-left:3.125rem;
+    
+}
+
+ .sitemapbg a{
+ text-decoration:none;
+
+}
+
+    .sitemapbg ul li{
+    color:white;
+   
+    
+    }
+    
+     .sitemapbg ul ul{
+ 
+    padding-left:50px;
+    font-size:30px;
+    }
+
+
 
 
 /*Page 1*/
 
+ 
+    .p1logotop{
 
-
-
-/*page 2 */
-
-    .p2bdy{
-
-    background:#000;
+    text-align:center;
+    width:100%;
+    position:relative;
+   
     }
-     
     
-     .p2brdr
+    
+ 
+    .p1logo-text{
+    color:#525252;
+    font-size:3.125rem;
+    position:absolute;
+    bottom:10%;
+    left:50%;
+    transform: translate(-50%,-50%)
+    }
+    
+   
+    
+     .p1brdr
      {
-    border:3px solid #180132;
-    border-radius:10px;
+    border: 0.1875rem solid #180132;
+    border-radius:0.625rem;
     background:black;
     padding-top:1%;
     padding-bottom:1%;
     color:white;
-    font-size:30px;
+    font-size:1.875rem;
     width:100%;
 
     
     
     }
     
+    .p1bdy{
+
+    background:#000;
+    }
+     
+   
     
-      .navbar ul{
+    .p1f2
+    {
+    margin:15%;
+    color:#fff;
+    text-align:center;
+    font-size:4.375rem;
+    margin-bottom:10%;
+    }
+    
+    .p1asus
+    {
+    width:18%;
+    float:left;
+    border:1px solid black;
+    background:#171717;
+    border-radius:1.25rem;
+    color:#fff;
+    min-height:50rem;
+    padding-top:1%;
+    text-align:center;
+    margin-left:5%;
+    }
+    
+    
+    .p1brandlineh4{
+    margin-top:6.875rem;
+    padding:3.125rem;
+    font-size:1.25rem;
+   
+    }
+    
+    .p1asuspic
+    {
+    width:100%;
+    }
+    
+     .p1lenovo
+    {
+    width:18%;
+    float:left;
+    border:1px solid black;
+    background:#171717;
+    border-radius:1.25rem;
+    color:#fff;
+    min-height:50rem;
+    padding-top:1%;
+    text-align:center;
+    margin-left:6%;
+    }
+    
+    .p1enovopic
+    {
+    width:100%;
+    }
+    
+    .p1msi
+    {
+    width:18%;
+    float:left;
+    border:0.0625rem solid black;
+    background:#171717;
+    border-radius:1.25rem;
+    color:#fff;
+    min-height:50rem;
+    padding-top:1%;
+    text-align:center;
+    margin-left:6%;
+    }
+    
+    .p1msipic
+    {
+    width:100%;
+    }
+    
+     .p1razer
+    {
+    width:18%;
+    float:right;
+    border:0.0625 solid black;
+    background:#171717;
+    border-radius:1.25rem;
+    color:#fff;
+    min-height:50rem;
+    padding-top:1%;
+    text-align:center;
+    margin-right:5%;
+    }
+    
+    .p1razerpic
+    {
+    width:100%;
+   
+    }
+    .lstdiv{
+
+  
+    border-radius:0.625rem;
+    color:#525252;
+    padding:1.25rem;
+    clear:both;
+    font-size:1.5625rem;
+    margin-top:56.25rem;
+    }
+    
+    .abtus{
+    
+    color:#fff;
+    margin-top:7.5rem;
+    }
+    
+    .fotr{
+    border:0.1875rem solid #262626;
+    border-radius:0.625rem;
+    color:#000;
+    padding:1.25rem;
+    clear:both;
+    font-size:1.5625rem;
+    background:#525252;
+    margin-top:12.5rem;
+    
+      
+    }
+    
+    
+    .fotr a:hover{
+      color:#3F1066;
+    }
+    
+   .fotr a{
+   text-decoration:none;
+    color:#000;
+   
+   }
+    
+    .liststyle{
+    list-style:none;
+    }
+    
+    .fotr ul{
+    list-style-type:none;
+    }
+    
+    .fotr ul li{
+    display: inline-block;
+    padding-right:3rem;
+    padding-bottom:15rem;
+  }
+    
+    }
+       
+    .navbar ul{
     background:black;
-    padding:0px;
+    padding:0;
     list-style-type:none;
     margin:0;
-    text-align:center;
-    overflow: hidden;
-    display:flex;
-    justify-content:space-around;
+   text-align:center;
+  
   
     }
     
     .navbar a{
  
     text-decoration:none;
-    display: block;
     color:#3F1066;
     }
    
    .navbar a:hover{
    color:#525252;
-   padding:10px;
-   border-bottom: 1px solid #525252;
+   padding:0.5rem;
+
  
    }
+ 
+  .navbar ul li {
+
+  display: inline;
+  padding-right:5rem;
+  padding-left:5.5rem;
+  }
+
+
+
+
+
+/*page 2 */
+
+    
+    
+   
    
     .p2d1d2{
-    border:2px solid white;
+    border:0.125rem solid white;
     color:white;
-    font-size:30px;
-    padding:10px;
-    margin:30px 50px;
+    font-size:1.875rem;
+    padding:0.625rem;
+    margin:1.875rem 3.125rem;
     width:15%;
     
     }
     .p2box1{
-    display:flex;
-    justify-content: space-between;
     width:100%;
     border:1px solid #525252;
-    border-radius:10px;
+    border-radius:0.625rem;
+    text-align:center;
+    }
+    
+    .p2dib{
+      display:inline-block;
+      margin-left:40px;
+      margin-right:1000px;
+    }
+    
+    .p2dib2{
+    display:inline-block;
+    margin-right:40px;
+
     }
     
     .p2liststyle{
     
-      padding:0px;
-      margin:0px;
+      padding:0;
+      margin:0;
       text-align:left;
-      list-style-position:inside;
+      list-style:none;
+     color:#fff;
     }
     
+   
+
     .buy{
-    border:3px solid white;
-    margin-top:35px;
+    border:0.1875rem solid white;
+    margin-bottom:20px;
     text-align:center;
     color:#000;
     background:#3F1066;
     border-color:#000;
+    padding-bottom:2px;
     }
   
   
@@ -134,14 +388,14 @@ fieldset.main
     {
     width:26%;
     float:left;
-    border:1px solid black;
-    background:#030303;
-    border-radius:20px;
+    border:0.0625rem solid black;
+    background:#171717;
+    border-radius:1.25rem;
     color:#fff;
-    min-height:930px;
+    min-height:55rem;
     padding-top:1%;
     margin-left:6%;
-    margin-top:50px;
+    margin-top:3.125rem;
     text-align:center;
     }
     
@@ -152,12 +406,12 @@ fieldset.main
     
     
      .p2explore{
-    margin-top:20px;
-    padding:50px;
-    font-size:20px;
+    margin-top:1.25rem;
+    padding:3.125rem;
+    font-size:1.25rem;
     float:left;
-    margin-left:5px;
-    color:#525252;
+    margin-left:0.3125rem;
+    color:#fff;
     }
     
     
@@ -165,15 +419,15 @@ fieldset.main
     {
     width:26%;
     float:left;
-    border:1px solid black;
-    background:#030303;
-    border-radius:20px;
+    border:0.0625rem solid black;
+    background:#171717;
+    border-radius:1.25rem;
     color:#fff;
-    min-height:930px;
+    min-height:55rem;
     padding-top:1%;
     text-align:center;
     margin-left:5%;
-    margin-top:50px;
+    margin-top:3.125rem;
     }
     
      .p2msi2
@@ -181,35 +435,79 @@ fieldset.main
     width:26%;
     float:right;
     border:1px solid black;
-    background:#030303;
-    border-radius:20px;
+    background:#171717;
+    border-radius:1.25rem;
     color:#fff;
-    min-height:930px;
+    min-height:55rem;
     padding-top:1%;
     text-align:center;
     margin-right:6%;
-    margin-top:50px;
+    margin-top:3.125rem;
     }
     
     
-     .fotr{
-    border:3px solid #262626;
-    border-radius:10px;
-    color:black;
-    padding:20px;
-    clear:both;
-    font-size:25px;
-    background:#525252;
-    margin-top:200px;
-    min-height:400px;
   
+    
+   
+    
+    .p3bn{
+    color:white;
+    margin-top:3.125rem;
+    margin-left:1.25rem;
     }
     
-    .liststyle{
-      list-style-type:none;
+    .p3asuspic{
+    width:70%;
+    margin-left:15%;
+    margin-right:15%;
     }
-       
     
+    .p3asustxt{
+    color:white;
+    font-size:6.25rem;
+    padding:11.875rem;
+    text-align:center;
+    padding-top:1px;
     
+  
+   
+    }
+    
+   
+    
+    .p3ul{
+    font-size:1.25rem;
+    float:left;
+    margin-left:3.125rem;
+    }
+    
+    table{
+   
+    float:right;
+    width:50%;
+    margin-right:5%;
+   
+    
+    }
+    
+    th{
+   
+    width:1.25rem;
+    color:white;
+    font-size:2.5rem;
+    text-align: left;   
+    }
+    
+    td{
+    border:1px solid white;
+    padding:0.625rem;
+    width:34%;
+    color:white;
+    font-size:2.5rem;
+    text-align: center;
+    }
+
+    
+   
  
     
